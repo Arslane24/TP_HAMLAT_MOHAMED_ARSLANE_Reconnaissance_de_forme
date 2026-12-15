@@ -25,7 +25,6 @@ def quantifier(image, nb_niveaux):
     resultat = resultat.astype(float) * 255 / (256 - pas)  # on etale sur 0..255
     return resultat.astype(np.uint8)
 
-# ---------- programme principal ----------
 
 image = charger_image("Cameraman.jpg")
 
