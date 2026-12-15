@@ -1,6 +1,3 @@
-# TP 1 - Le canal alpha (RGBA)
-# Reconnaissance des formes - M1
-
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
@@ -28,8 +25,6 @@ def composer_sur_fond(image, alpha, couleur_fond):
     resultat = image * poids + fond * (1 - poids)
     return resultat.astype(np.uint8)
 
-
-# ---------- programme principal ----------
 
 image = charger_image("astronaute.jpg")
 hauteur, largeur, nb_canaux = image.shape
