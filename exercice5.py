@@ -1,6 +1,3 @@
-# TP 1 - Transformations geometriques d'une image
-# Reconnaissance des formes - M1
-
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
@@ -32,8 +29,6 @@ def reduire(image, taille):
     # Reduction a taille x taille pixels
     return cv2.resize(image, (taille, taille), interpolation=cv2.INTER_AREA)
 
-
-# ---------- programme principal ----------
 
 image = charger_image("Cameraman.jpg")
 
