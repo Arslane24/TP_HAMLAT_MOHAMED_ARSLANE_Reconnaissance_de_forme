@@ -1,6 +1,3 @@
-# TP 1 - Les differents types d'images
-# Reconnaissance des formes - M1
-
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
@@ -29,9 +26,6 @@ def garder_canal(image, numero):
     resultat[:, :, numero] = image[:, :, numero]
     return resultat
 
-
-
-# ---------- programme principal ----------
 
 image = charger_image("astronaute.jpg")
 image_grise = convertir_en_gris(image)
