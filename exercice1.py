@@ -1,6 +1,3 @@
-# TP 1 - Echantillonnage et quantification d'une image
-# Reconnaissance des formes - M1
-
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
