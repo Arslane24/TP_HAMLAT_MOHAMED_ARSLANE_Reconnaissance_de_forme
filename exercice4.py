@@ -1,6 +1,3 @@
-# TP 1 - Influence du contraste sur l'image et son histogramme
-# Reconnaissance des formes - M1
-
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
@@ -24,8 +21,6 @@ def calculer_histogramme(image):
     histogramme = cv2.calcHist([image], [0], None, [256], [0, 256])
     return histogramme.flatten()
 
-
-# ---------- programme principal ----------
 
 image = charger_image("Cameraman.jpg")
 
